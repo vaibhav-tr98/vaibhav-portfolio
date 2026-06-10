@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050816;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+body {
+  background: radial-gradient(
+      circle at top,
+      rgba(128, 0, 255, 0.25),
+      transparent 40%
+    ),
+    #050816;
+}
+html {
+  scroll-behavior: smooth;
+}
